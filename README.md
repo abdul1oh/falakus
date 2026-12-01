@@ -1,3 +1,17 @@
+> ## About this fork
+>
+> This is my fork of the Falakus team repository, kept as part of my portfolio.
+>
+> **What it was:** a team entry for the **NASA Space Apps Challenge 2026**, challenge *Dancing with the SARs*, from the Tashkent location. An interactive web map that reads NASA-ISRO NISAR radar data and shows what changed on the ground, through cloud and at night.
+>
+> **My contribution:** the UI of the app, and ideas that shaped what it does. The application code in this repository was committed by my teammates: **[Murodjon Tolipov](https://github.com/tolipovmurodjon)** (100 commits) and **Zaynobiddin Shaxobiddinov** (7 commits).
+>
+> **Original repository:** [tolipovmurodjon/falakus](https://github.com/tolipovmurodjon/falakus) — please star and follow the original, not this fork.
+>
+> — Abdulloh Yo'ldoshev · [LinkedIn](https://www.linkedin.com/in/abdulloh-yoldoshev-0035a2279)
+
+---
+
 # Falakus
 
 > **Team: start with [docs/TEAM.md](docs/TEAM.md)** (story, status, how to run, rules, next steps).
