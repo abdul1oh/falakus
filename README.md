@@ -195,6 +195,8 @@ python tools/gunw_read.py panama_m77 -80.7566 7.6069 20261002 20261014 --km 30  
 
 Team of 4 from Tashkent, Uzbekistan. NASA Space Apps Challenge 2026.
 
+- **Abdulloh Yo'ldoshev** - [@abdul1oh](https://github.com/abdul1oh) - UI work and project ideas
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
